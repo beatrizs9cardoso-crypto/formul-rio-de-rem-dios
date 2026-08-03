@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="PT-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  <title>Cadastro remedios</title>
+</head>
+
+<body>
+  <div class="container">
+
+    <div class="formulario">
+      <form id="formRemedio">
+
+        <label for="id">Id:</label><br>
+        <input type="number" id="id" name="id"> <br><br>
+
+
+        <label for="nome">Nome do remedio: </label><br>
+        <input type="text" id="nome" name="nome"> <br><br>
+
+        <label for="categoria">Categoria:</label><br>
+        <input type="text" id="categoria" name="categoria"><br><br>
+
+        <label for="preco">Preço:</label><br>
+        <input type="number" id="preco" name="Preco"><br><br>
+
+        <label for="estoque">Estoque:</label><br>
+        <input type="number" id="estoque" name="estoque"><br><br>
+
+
+
+        <button type="submit">Salvar</button>
+        <button type="button" id="btnEditar">Editar </button>
+        <button type="button" id="btnExcluir">Excluir</button>
+
+      </form>
+    </div>
+
+
+    <div class="tabela">
+      <h2>Tabela de remedios</h2>
+      <table id="TabelaRemedios" border="1">
+        <tr>
+          <th>Id</th>
+          <th>Nome do remedio</th>
+          <th>Categoria</th>
+          <th>Preço</th>
+          <th>Estoque</th>
+        </tr>
+        <tr>
+          <td> 01 </td>
+          <td>Dipirona 500mg</td>
+          <td>Generico</td>
+          <td>R$ 4,00</td>
+          <td>500</td>
+        </tr>
+        <tr>
+          <td> 02 </td>
+          <td>Parecetamol 500mg</td>
+          <td>Generico</td>
+          <td>R$ 9,00</td>
+          <td>400</td>
+        </tr>
+        <tr>
+          <td> 03 </td>
+          <td>Tetraciclina 500mg</td>
+          <td>Antibiotico</td>
+          <td>R$ 11,00</td>
+          <td>60</td>
+        </tr>
+        <tr>
+          <td> 04 </td>
+          <td> Tadalafila 20mg</td>
+          <td>Generico</td>
+          <td>R$ 11,00</td>
+          <td>30</td>
+        </tr>
+        <tr>
+          <td> 05 </td>
+          <td> Clonazepam 2mg</td>
+          <td>controlado</td>
+          <td>R$ 19,00</td>
+          <td>50</td>
+        </tr>
+
+
+      </table>
+    </div>
+  </div>
+
+
+</body>
+
+</html>

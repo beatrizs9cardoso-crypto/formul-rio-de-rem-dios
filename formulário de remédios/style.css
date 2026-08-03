@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 1rem;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #f4f4f4;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  max-width: 1920px;
+  width: 100%;
+}
+
+.formulario {
+  max-width: 300px;
+  width: 100%;
+}
+
+.tabela {
+  max-width: 700px;
+  width: 100%;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #000;
+  padding: 10px;
+}
+
+@media (max-width: 1050px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .formulario {
+    margin-top: 2rem;
+  }
+
+  .formulario,
+  .tabela {
+    max-width: 100%;
+    margin-left: 2rem;
+  }
+}
